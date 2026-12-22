@@ -1,0 +1,20 @@
+[
+  {
+    "tmdbId": 157336,
+    "title": "Interstellar",
+    "rating": "9.5/10",
+    "review": "Un capolavoro visivo ed emotivo. La colonna sonora di Hans Zimmer e la gestione del tempo lo rendono un viaggio indimenticabile nello spazio e nei legami umani."
+  },
+  {
+    "tmdbId": 27205,
+    "title": "Inception",
+    "rating": "9/10",
+    "review": "Un thriller geniale costruito a matrioska nei sogni. Richiede attenzione dall'inizio alla fine, ma ripaga con una regia impeccabile e un finale iconico."
+  },
+  {
+    "tmdbId": 155,
+    "title": "Il cavaliere oscuro",
+    "rating": "9.5/10",
+    "review": "Molto più di un film sui supereroi: un poliziesco cupo e teso, reso leggendario dall'interpretazione del Joker di Heath Ledger."
+  }
+]

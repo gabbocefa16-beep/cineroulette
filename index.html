@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineRoulette — Consigli di Film</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --success: #22c55e;
+      --danger: #ef4444;
+      --prime: #00a8e1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 24px;
+      background: var(--card);
+      padding: 6px;
+      border-radius: 12px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+    }
+
+    .movie-card {
+      background: var(--card);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: row;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+
+    .poster-wrapper {
+      flex: 0 0 240px;
+      background: #0b1120;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .poster-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .movie-info {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .movie-header h2 {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .rating {
+      background: rgba(250, 204, 21, 0.15);
+      color: #facc15;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .prime-badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .prime-yes {
+      background: rgba(0, 168, 225, 0.2);
+      color: var(--prime);
+      border: 1px solid var(--prime);
+    }
+
+    .prime-no {
+      background: rgba(148, 163, 184, 0.15);
+      color: var(--muted);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+
+    .review-box {
+      background: rgba(15, 23, 42, 0.6);
+      padding: 14px;
+      border-radius: 10px;
+      border-left: 3px solid var(--accent);
+      margin-bottom: 20px;
+      line-height: 1.5;
+      font-size: 0.95rem;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover { opacity: 0.9; }
+
+    .btn-seen {
+      background: var(--success);
+      color: #052e16;
+    }
+
+    .btn-next {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .watched-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .watched-item {
+      background: var(--card);
+      padding: 16px;
+      border-radius: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .watched-item h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .watched-item p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .btn-remove {
+      background: rgba(239, 68, 68, 0.15);
+      color: var(--danger);
+      border: 1px solid var(--danger);
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      text-align: center;
+      background: var(--card);
+      padding: 40px 20px;
+      border-radius: 16px;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 32px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 600px) {
+      .movie-card { flex-direction: column; }
+      .poster-wrapper { flex: none; height: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CineRoulette</h1>
+    <p>Scopri il prossimo film da guardare</p>
+  </header>
+
+  <div class="tabs">
+    <button id="tab-suggest" class="tab-btn active">Cosa guardo?</button>
+    <button id="tab-watched" class="tab-btn">Già visti (<span id="watched-count">0</span>)</button>
+  </div>
+
+  <main class="container">
+    <!-- Sezione Proposta -->
+    <section id="view-suggest">
+      <div id="movie-container"></div>
+    </section>
+
+    <!-- Sezione Già Visti -->
+    <section id="view-watched" class="hidden">
+      <div id="watched-container" class="watched-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    Dati film e disponibilità streaming in Italia forniti da TMDB &amp; JustWatch.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
