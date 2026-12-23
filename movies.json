@@ -2,19 +2,43 @@
   {
     "tmdbId": 157336,
     "title": "Interstellar",
-    "rating": "9.5/10",
-    "review": "Un capolavoro visivo ed emotivo. La colonna sonora di Hans Zimmer e la gestione del tempo lo rendono un viaggio indimenticabile nello spazio e nei legami umani."
+    "rating": "7.5/10",
+    "review": "Film del 2014 alla regia di Christopher Nolan. Visivamente imponente, sia nelle scene ambientate sulla terra che nello spazio. La colonna sonora di Hans Zimmer accompagna in modo epico tutto lo scorrere del film. Il tema dell'esplorazione e della riceerca del senso è centrale, (- Un tempo per la meraviglia alzavamo lo sguardo al cielo sentendoci parte del firmamento, ora invece lo abbassiamo preoccupati di far parte del mare di fango-), per Cooper questa domanda si incastona in una missione più grande, quella di trovare un'altra casa per l'umanità. Come nella maggior parte dei suoi film Nolan gioca con lo scorrere del tempo, in questo particolare caso con una plausibile spiegazione fisica. L'altro tema centrale è l'amore, presentato quasi come una forza dimensionale al pari della gravità, che indirizza le scelte dei personaggi."
   },
   {
     "tmdbId": 27205,
     "title": "Inception",
-    "rating": "9/10",
-    "review": "Un thriller geniale costruito a matrioska nei sogni. Richiede attenzione dall'inizio alla fine, ma ripaga con una regia impeccabile e un finale iconico."
+    "rating": "7/10",
+    "review": "Film del 2010 alla regia di Christopher Nolan. Film visivamente incredibile in grado di restituire con i mezzi propri del cinema un immaginario visivo di tale impatto da far passare quasi in secondo piano la matrioska concettuale che supportava. Sono tanti gli snodi umani sottesi: il bruciante senso di perdita del rapporto appunto tra marito e moglie, a causa di un misterioso dramma che si rinnova, la relazione tormentata di un figlio con il padre che non lo stima per nulla, la solitudine e difficoltà di stare nella realtà."
   },
   {
     "tmdbId": 155,
     "title": "Il cavaliere oscuro",
     "rating": "9.5/10",
     "review": "Molto più di un film sui supereroi: un poliziesco cupo e teso, reso leggendario dall'interpretazione del Joker di Heath Ledger."
-  }
+  },
+  {
+    "tmdbId": 1368337,
+    "title": "The Odyssey",
+    "rating": "7.5/10",
+    "review": "Film del 2026 alla regia di Christopher Nolan. Il viaggio di Ulisse sembra quasi solo in sottofondo, la domanda che attraversa il film è: -Cosa accade quando si smette di vedere il sacro e il divino presente nell'uomo?-, ben espressa dalla famosa legge di Zeus (Accogli ed onora lo straniero perchè potrebbe essere Zeus sotto mentite spoglie)."
+  },
+   {
+    "tmdbId": 1325734,
+    "title": "The Drama",
+    "rating": "7/10",
+    "review": "Film del 2026 alla regia di Kristoffer Borgli. Film molto interessante che tenta di toccare diversi temi, per esempio la complessità delle ragioni per cui uno è spinto a fare certe cose terribili, che non è riducibile ad un causalismo psicologico (la storia di adolescenza della protagonista), cosa vuol dire conoscere l'altro e cosa ne rende davvero possibile l'accettazione. Prestazione attoriale dei due protagonisti incredibile."
+  },
+   {
+    "tmdbId": 1284465,
+    "title": "Robin Hood - Il prezzo del sangue",
+    "rating": "6.5/10",
+    "review": "Film del 2026 alla regia di Michael Sarnoski. Il film reinterpreta la tardizionale leggenda di Robin Hood in maniera molto più cupa, spogliando il protagonista della vesta di eroe. Paesaggi e luci mostrati sono impressionanti."
+  },
+   {
+    "tmdbId": 1375441,
+    "title": "Primetime",
+    "rating": "6.5/10",
+    "review": "Film del 2026 alla regia di Lance Oppenheim. Il film reinterpreta la tardizionale leggenda di Robin Hood in maniera molto più cupa, spogliando il protagonista della vesta di eroe. Paesaggi e luci mostrati sono impressionanti."
+  },
 ]
