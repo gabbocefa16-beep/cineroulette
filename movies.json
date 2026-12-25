@@ -12,27 +12,27 @@
     "review": "Film del 2010 alla regia di Christopher Nolan. Film visivamente incredibile in grado di restituire con i mezzi propri del cinema un immaginario visivo di tale impatto da far passare quasi in secondo piano la matrioska concettuale che supportava. Sono tanti gli snodi umani sottesi: il bruciante senso di perdita del rapporto appunto tra marito e moglie, a causa di un misterioso dramma che si rinnova, la relazione tormentata di un figlio con il padre che non lo stima per nulla, la solitudine e difficoltà di stare nella realtà."
   },
   {
-    "tmdbId": 272,
-    "title": "Batman Begins",
+    "tmdbId": 438631,
+    "title": "Dune"
     "rating": "8.5/10",
-    "review": "L'inizio della trilogia di Nolan: realistico, cupo e con un'ottima costruzione del personaggio.",
-    "saga": "Trilogia del Cavaliere Oscuro",
+    "review": "Primo capitolo della saga. Villeneuve ci introduce in maniera epica e scenograficamente incredibile a tutto l'immaginario dell'universo descritto da Frank Herbert. Dai paesaggi ai suoni utilizzati, il regista riesce a farti immergere completamente. La storia sembra essere quella di una lotta umana per il potere (sulla spezia) ma il primo impatto riguarda le scale cosmiche, non stati o città ma pianeti. I personaggi sono per lo più umani, o quantomeno umani in una chiave futura. In certe cose molto vicini a noi ma allo stesso tempo distanti in alcune reazioni e atteggiamenti. Il film si dedica sopratutto all'approfondimento ed introspezione dei vari protagonisti.",
+    "saga": "Dune di Denis Villeneuve",
     "sagaOrder": 1
   },
   {
-    "tmdbId": 155,
-    "title": "Il cavaliere oscuro",
-    "rating": "9.5/10",
+    "tmdbId": 693134,
+    "title": "Dune - Parte due",
+    "rating": "8/10",
     "review": "Molto più di un film sui supereroi: un poliziesco cupo e teso, reso leggendario dal Joker di Heath Ledger.",
-    "saga": "Trilogia del Cavaliere Oscuro",
+    "saga": "Dune di Denis Villeneuve",
     "sagaOrder": 2
   },
   {
-    "tmdbId": 49026,
-    "title": "Il cavaliere oscuro - Il ritorno",
-    "rating": "8.5/10",
+    "tmdbId": 1170608,
+    "title": "Dune - parte tre",
+    "rating": "8/10",
     "review": "Una chiusura epica per la trilogia, con un ottimo Bane e tanta tensione.",
-    "saga": "Trilogia del Cavaliere Oscuro",
+    "saga": "Dune di Denis Villeneuve",
     "sagaOrder": 3
   },
   {
@@ -51,7 +51,7 @@
     "tmdbId": 1284465,
     "title": "Robin Hood - Il prezzo del sangue",
     "rating": "6.5/10",
-    "review": "Film del 2026 alla regia di Michael Sarnoski. Il film reinterpreta la tardizionale leggenda di Robin Hood in maniera molto più cupa, spogliando il protagonista della vesta di eroe. Paesaggi e luci mostrati sono impressionanti."
+    "review": "Film del 2026 alla regia di Michael Sarnoski. Il film reinterpreta la tradizionale leggenda di Robin Hood in maniera molto più cupa, spogliando il protagonista della vesta di eroe. Paesaggi e luci mostrati sono impressionanti."
   },
    {
     "tmdbId": 1375441,
