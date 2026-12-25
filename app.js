@@ -68,29 +68,57 @@ async function fetchMovieDetails(tmdbId) {
 }
 
 // Sceglie un film casuale tra quelli non ancora visti
-async function pickRandomMovie() {
-  const watchedIds = getWatchedIds();
-  const available = allMovies.filter((m) => !watchedIds.includes(m.tmdbId));
-  const container = document.getElementById("movie-container");
+// Crea l'HTML del riquadro saga (solo se il film fa parte di una saga con almeno 1 film)
+function buildSagaHtml(movie, watchedIds) {
+  if (!movie.saga) return "";
 
-  if (available.length === 0) {
-    container.innerHTML = `
-      <div class="empty-state">
-        <h2>Hai visto tutti i film della lista!</h2>
-        <p style="margin-top: 8px;">Vai nella scheda "Già visti" per rimuoverne qualcuno e rivederlo.</p>
+  const sagaMovies = allMovies
+    .filter((m) => m.saga === movie.saga)
+    .sort((a, b) => (a.sagaOrder || 0) - (b.sagaOrder || 0));
+
+  // Se c'è solo quel film della saga, mostra solo il badge del capitolo
+  const positionText = movie.sagaOrder
+    ? `Parte ${movie.sagaOrder} di ${sagaMovies.length}`
+    : `${sagaMovies.length} film`;
+
+  const itemsHtml = sagaMovies
+    .map((m) => {
+      const isCurrent = m.tmdbId === movie.tmdbId;
+      const isWatched = watchedIds.includes(m.tmdbId);
+      const orderLabel = m.sagaOrder ? `#${m.sagaOrder} ` : "";
+      const statusLabel = isCurrent
+        ? "In visione"
+        : isWatched
+        ? "✓ Già visto"
+        : "Apri →";
+
+      return `
+        <button class="saga-item ${isCurrent ? "current" : ""}" data-id="${m.tmdbId}" ${isCurrent ? "disabled" : ""}>
+          <span>${orderLabel}${m.title}</span>
+          <span class="saga-item-meta">${statusLabel}</span>
+        </button>
+      `;
+    })
+    .join("");
+
+  return `
+    <div class="saga-box">
+      <div class="saga-title">
+        <span>Saga: ${movie.saga}</span>
+        <span>${positionText}</span>
       </div>
-    `;
-    return;
-  }
+      <div class="saga-list">
+        ${itemsHtml}
+      </div>
+    </div>
+  `;
+}
 
-  // Evita di proporre lo stesso film due volte di fila (se ce ne sono almeno 2)
-  let pool = available;
-  if (available.length > 1 && currentMovie) {
-    pool = available.filter((m) => m.tmdbId !== currentMovie.tmdbId);
-  }
-
-  const chosen = pool[Math.floor(Math.random() * pool.length)];
+// Mostra la scheda di un film specifico (sia scelto a caso, sia cliccato dalla saga)
+async function showMovie(chosen) {
   currentMovie = chosen;
+  const container = document.getElementById("movie-container");
+  const watchedIds = getWatchedIds();
 
   container.innerHTML = `<div class="empty-state">Controllo disponibilità su Amazon Prime...</div>`;
 
@@ -103,6 +131,9 @@ async function pickRandomMovie() {
   } else if (details.onPrime === false) {
     primeBadgeHtml = `<span class="prime-badge prime-no">✕ Non incluso in Prime Video (IT)</span>`;
   }
+
+  const sagaHtml = buildSagaHtml(chosen, watchedIds);
+  const isAlreadyWatched = watchedIds.includes(chosen.tmdbId);
 
   container.innerHTML = `
     <div class="movie-card">
@@ -123,9 +154,10 @@ async function pickRandomMovie() {
             <strong>La mia recensione:</strong><br>
             ${chosen.review}
           </div>
+          ${sagaHtml}
         </div>
         <div class="actions">
-          <button id="btn-seen" class="btn btn-seen">Già visto</button>
+          <button id="btn-seen" class="btn btn-seen">${isAlreadyWatched ? "Già in lista ✓" : "Già visto"}</button>
           <button id="btn-next" class="btn btn-next">Proponi un altro</button>
         </div>
       </div>
@@ -140,8 +172,41 @@ async function pickRandomMovie() {
   document.getElementById("btn-next").addEventListener("click", () => {
     pickRandomMovie();
   });
+
+  // Collega il clic su ogni altro film della saga
+  container.querySelectorAll(".saga-item:not(.current)").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = Number(btn.dataset.id);
+      const targetMovie = allMovies.find((m) => m.tmdbId === targetId);
+      if (targetMovie) showMovie(targetMovie);
+    });
+  });
 }
 
+// Sceglie un film casuale tra quelli non ancora visti
+function pickRandomMovie() {
+  const watchedIds = getWatchedIds();
+  const available = allMovies.filter((m) => !watchedIds.includes(m.tmdbId));
+  const container = document.getElementById("movie-container");
+
+  if (available.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <h2>Hai visto tutti i film della lista!</h2>
+        <p style="margin-top: 8px;">Vai nella scheda "Già visti" per rimuoverne qualcuno e rivederlo.</p>
+      </div>
+    `;
+    return;
+  }
+
+  let pool = available;
+  if (available.length > 1 && currentMovie) {
+    pool = available.filter((m) => m.tmdbId !== currentMovie.tmdbId);
+  }
+
+  const chosen = pool[Math.floor(Math.random() * pool.length)];
+  showMovie(chosen);
+}
 // Disegna la lista dei film già visti
 function renderWatchedList() {
   const watchedIds = getWatchedIds();
