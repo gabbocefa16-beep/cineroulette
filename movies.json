@@ -12,10 +12,28 @@
     "review": "Film del 2010 alla regia di Christopher Nolan. Film visivamente incredibile in grado di restituire con i mezzi propri del cinema un immaginario visivo di tale impatto da far passare quasi in secondo piano la matrioska concettuale che supportava. Sono tanti gli snodi umani sottesi: il bruciante senso di perdita del rapporto appunto tra marito e moglie, a causa di un misterioso dramma che si rinnova, la relazione tormentata di un figlio con il padre che non lo stima per nulla, la solitudine e difficoltà di stare nella realtà."
   },
   {
+    "tmdbId": 272,
+    "title": "Batman Begins",
+    "rating": "8.5/10",
+    "review": "L'inizio della trilogia di Nolan: realistico, cupo e con un'ottima costruzione del personaggio.",
+    "saga": "Trilogia del Cavaliere Oscuro",
+    "sagaOrder": 1
+  },
+  {
     "tmdbId": 155,
     "title": "Il cavaliere oscuro",
     "rating": "9.5/10",
-    "review": "Molto più di un film sui supereroi: un poliziesco cupo e teso, reso leggendario dall'interpretazione del Joker di Heath Ledger."
+    "review": "Molto più di un film sui supereroi: un poliziesco cupo e teso, reso leggendario dal Joker di Heath Ledger.",
+    "saga": "Trilogia del Cavaliere Oscuro",
+    "sagaOrder": 2
+  },
+  {
+    "tmdbId": 49026,
+    "title": "Il cavaliere oscuro - Il ritorno",
+    "rating": "8.5/10",
+    "review": "Una chiusura epica per la trilogia, con un ottimo Bane e tanta tensione.",
+    "saga": "Trilogia del Cavaliere Oscuro",
+    "sagaOrder": 3
   },
   {
     "tmdbId": 1368337,
@@ -39,6 +57,6 @@
     "tmdbId": 1375441,
     "title": "Primetime",
     "rating": "6.5/10",
-    "review": "Film del 2026 alla regia di Lance Oppenheim. Il film reinterpreta la tardizionale leggenda di Robin Hood in maniera molto più cupa, spogliando il protagonista della vesta di eroe. Paesaggi e luci mostrati sono impressionanti."
+    "review": "Film del 2026 alla regia di Lance Oppenheim. "
   }
 ]
