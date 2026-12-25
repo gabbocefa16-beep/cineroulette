@@ -13,7 +13,7 @@
   },
   {
     "tmdbId": 438631,
-    "title": "Dune"
+    "title": "Dune",
     "rating": "8.5/10",
     "review": "Primo capitolo della saga. Villeneuve ci introduce in maniera epica e scenograficamente incredibile a tutto l'immaginario dell'universo descritto da Frank Herbert. Dai paesaggi ai suoni utilizzati, il regista riesce a farti immergere completamente. La storia sembra essere quella di una lotta tremendamente umana per il potere (sulla spezia) ma allo stesso tempo ci sono tanti elementi che mettono distanza da un empatia con lo spettatore. Il film chiarisce subito che tutti i persoanggi presentati sono umani ma in un futuro così distante che sembra che certi aspetti e reazioni umane siano cambiate nel tempo. Il film si dedica sopratutto all'approfondimento ed introspezione dei vari protagonisti.",
     "saga": "Dune di Denis Villeneuve",
@@ -57,6 +57,86 @@
     "tmdbId": 1375441,
     "title": "Primetime",
     "rating": "6.5/10",
-    "review": "Film del 2026 alla regia di Lance Oppenheim. "
+    "review": "Film del 2026 alla regia di Lance Oppenheim. E' una feroce riflessione sul rapporto tra l’apparente giustizia mediatica e la spettacolarizzazione dell’informazione sensazionalistica. Al centro della narrazione c’è la storia — l’ascesa e la successiva decadenza — di To Catch a Predator, il controverso programma televisivo andato in onda sulla NBC tra il 2004 e il 2007. Viene da chiedersi fino a che punto sia lecito spingerci e quanto sia davvero accettabile sfruttare le potenzialità dei media in nome di una fittizia giustizia, per altro in una forma che non comtempla minimamente il valore e la dignità umana per quanto terribili siano i peccati. Uno spaccato di una società che desiderà solo crocifissioni senza contemplare la dimensione del perdono."
+  },
+   {
+    "tmdbId": 170,
+    "title": "28 giorni dopo",
+    "rating": "6.5/10",
+    "review": "Film del 2003 alla regia di Danny Boyle. Uno dei film must per quanto riguarda la diffusione di epidemie zombies. Film girato in assoluta economia (cast all'epoca quasi sconosciuto, riprese in digitale, effetti speciali ai minimi termini).",
+    "saga": "28 giorni dopo",
+    "sagaOrder": 1
+  },
+  {
+    "tmdbId": 1100988,
+    "title": "28 anni dopo",
+    "rating": "5.5/10",
+    "review": "Film del 2025, torna alla regia di Danny Boyle. Idee registiche molto interessanti, sopratutto per quanto riguarda l'utilizzo degli infetti. Il problema è nelle interazioni tra personaggi, il rapporto tra Spike e la madre e quello con il dottor Kelson, non è be chiaro a cosa puntino. L'impatto è quella di tanta carne al fuoco ma alla fine non rimane altro che cenere.",
+    "saga": "28 giorni dopo",
+    "sagaOrder": 3
+  },
+   {
+    "tmdbId": 1272837,
+    "title": "28 anni dopo- Il tempio delle ossa",
+    "rating": "5/10",
+    "review": "Film del 2026 alla regia di Nia DaCosta. Sequel diretto di 28 anni dopo, riprende la storia di Spike dal punto in cui l'avevamo lasciato. Stessi problemi del film precedente, in più si scade in una pura violenza che se anche giustificata nel contesto della narrazione offusca tutto.",
+    "saga": "28 giorni dopo",
+    "sagaOrder": 4
+  },
+   {
+    "tmdbId": 1562,
+    "title": "28 settimane dopo",
+    "rating": "6/10",
+    "review": "Film del 2007 alla regia di Juan Carlos Fresnadillo. Tentato proseguimento della saga che però riesce piuttosto poco, nessuna particolare idea innovativa e le interazioni tra i personaggi sono piuttosto piatte.",
+    "saga": "28 giorni dopo",
+    "sagaOrder": 2
+  },
+  {
+    "tmdbId": 785084,
+    "title": "The Whale",
+    "rating": "8.5/10",
+    "review": "Film del 2022 alla regia di Darren Aronofsky. L’opera si declina in mille sfaccettature con l’avanzare dei minuti, trasformandosi in un film-matrioska capace di trattare temi come la paternità, la morte, la solitudine, la malattia e – sopra tutti – l’amore incondizionato verso gli altri. Accompagnando Charlie nella sua immobile quotidianità fatta di tentazioni golose, videolezioni e visite della sua donna delle pulizie, scopriamo tutti i tasselli di una storia costruita all’insegna dell’equilibrio narrativo: mai un gesto o una battuta risultano fuori posto o sopra le righe, e anche se il cuore della vicenda si svela con un certo agio, lo spettatore viene sin da subito catturato tanto dall’inusualità del racconto quanto dalla sua profondità. Performance attoriale incredibile di Brendan Faser."
+  },
+   {
+    "tmdbId": 11423,
+    "title": "Memorie di un assassino",
+    "rating": "8.5/10",
+    "review": "Film del 2003 alla regia di Bong Joon Ho. Spesso pensiamo che il male abbia sempre sembianze perfettamente riconoscibili, che si possa ridurre ad una serie di causalità e che quasi come un equazione, si possa dedurre facilmente chi è capace di compiere certi atti; questo film in maniera geniale rompe questa logica restituendo l'idea del mistero del male nell'uomo, la domanda finale: - Che faccia aveva? Una faccia normale... -."
+  },
+   {
+    "tmdbId": 11423,
+    "title": "Memorie di un assassino",
+    "rating": "8.5/10",
+    "review": "Film del 2003 alla regia di Bong Joon Ho. Spesso pensiamo che il male abbia sempre sembianze perfettamente riconoscibili, che si possa ridurre ad una serie di causalità e che quasi come un equazione si possa dedurre facilmente chi è capace di fare il male; questo film in maniera geniale rompe questa logica restituendo l'idea del mistero del male nell'uomo, la domanda finale: - Che faccia aveva? Una faccia normale... -."
+  },
+  {
+    "tmdbId": 553,
+    "title": "Dogville",
+    "rating": "8/10",
+    "review": "Film del 2003 alla regia di Lars Von Trier. La sceneggiatura è geniale, l'idea di questo paesino le cui case sono trasparenti come lo sono le vite dei cittadini è di un impatto incredibile. L'ombra qui non è il vestibolo della luce ma anzi tutto il bene che esiste, è solo apparenza, è solo il miele che serve ad addolcire la venuta della verità, che è male, cattiveria .Persino la protagonista, Grave che è l'unica veramente buona, alla fine appassisce."
+  },
+   {
+    "tmdbId": 359940,
+    "title": "Tre manifesti a Ebbing, Missouri",
+    "rating": "9/10",
+    "review": "Film del 2017 alla regia di Martin McDonagh. Film bellissimo e volutamente contraddittorio. Ti permette di immedesimarti tantissimo con i personaggi per chiederti se ciò che stiano facendo sia sbagliato ma in fondo comprensibile per il dolore provato. All'inizio il film è pieno di violenza: i dialoghi e le azioni dei personaggi, ma poi si insinua nascosto e poi sempre più evidente l'amore. (Le lettere dello sceriffo, la redenzione di Dixon, il bicchiere con il succo d'arancia di Red ). Mi è venuta in mente quelle frase di tolkien: ..il mare opera con grandi poteri e successi, invano preparando il terreno affinché un bene inaspettato germogli...."
+  },
+  {
+    "tmdbId": 5924,
+    "title": "Papillon",
+    "rating": "8/10",
+    "review": "Film del 1974 alla regia di Franklin J. Schaffner. La continua ricerca della libertà e il suo significato, è al centro del film, attraverso la storia del criminale Papillon. Tutte le sue fughe dalla prigonia in nome di questa libertà, lasciano l'amaro in bocca e restituiscono un idea di incompiutezza, senza un ideale per cui dare la vita, vagabondiamo. Questa idea è magistralmente espressa nel sogno che il protagonista fa, compaino tre figure maschili che gli dicono: -Sei accusato del peccato più grave, quello di aver sprecato la tua vita-."
+  },
+  {
+    "tmdbId": 840430,
+    "title": "The Holdovers",
+    "rating": "8/10",
+    "review": "Film del 2023 alla regia di Alexander Payne. Il film è una storia sull’assenza della famiglia e sul modo in cui la differenza di classe limiti la vita e le prospettive delle persone. Sia Paul, che Angus e Mary sono tutti degli estranei alla scuola Barton. Hunham è un docente atipico e malamente tollerato, Angus è lì esclusivamente grazie alle ricche tasche del suo insensibile patrigno (che lo vuole fuori dai piedi), Mary è solo un’oscura e invisibile dipendente. Eppure, anche se sono più o meno dimenticati dal resto dell’istituzione, è evidente che sono gli unici a incarnare veramente l’idea educativa di una scuola. I rapporti e le interazioni tra i vari protagonisti sono bellissimi."
+  },
+   {
+    "tmdbId": 929590,
+    "title": "Civil War",
+    "rating": "7/10",
+    "review": "Film del 2024 alla regia di Alex Garland. Film che vuole mettere in scena un attualissima normalizzazione della violenza (nella trama all'interno di questa sanguinosa guerra civile). Il personaggio più interessante è quello di Lee, i suoi occhi parlano chiaro come un personaggio che ha visto tutto, incapace di sgomento davanti a un’America che si sgretola davanti ai suoi occhi. La protagonista vive in prima persona lo scenario di un paese che corre verso l’estinzione senza neanche sapere perché. Il suo regista, incarna la convinzione che qualunque cosa sbatta in faccia allo spettatore non possa mai essere abbastanza."
   }
 ]
