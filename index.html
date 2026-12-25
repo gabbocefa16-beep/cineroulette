@@ -249,6 +249,63 @@
       .movie-card { flex-direction: column; }
       .poster-wrapper { flex: none; height: 320px; }
     }
+    .saga-box {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+    }
+
+    .saga-title {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .saga-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .saga-item {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid transparent;
+      color: var(--text);
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .saga-item:hover {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    .saga-item.current {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.18);
+      font-weight: 600;
+      cursor: default;
+    }
+
+    .saga-item-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-left: 8px;
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
