@@ -168,5 +168,35 @@
     "title": "Le otto montagne",
     "rating": "7.5/10",
     "review": "Film del 2014 alla regia di Felix van Groeningen. Una storia di amicizia, di padri e di figli e delle scelte che facciamo nella vita che ci viene data, sullo sfondo delle montagne che dobbiamo scalare sia fisicamente che interiormente. Una storia sull’inesorabile ricerca del conoscere sé stessi e sull'essere essere fedeli agli altri. Fotografia incredibile."
+  },
+   {
+    "tmdbId": 13223,
+    "title": "Gran Torino",
+    "rating": "8.5/10",
+    "review": "Film del 2008 alla regia di Clint Eastwood. Storia e personaggi sono costruiti in maniera fantastica, lo spettatore è riesce ad immedesimarsi nella loro vita, ne coglie i drammi. Il protagonista incarna l'uomo burbero, violento e imperfetto che siamo tutti noi ma che alla fine (in una scena che è storia del cinema) sceglie il bene e il sacrificio."
+  },
+   {
+    "tmdbId": 414906,
+    "title": "The Batman",
+    "rating": "7.5/10",
+    "review": "Film del 2022 alla regia di Matt Reeves. Prima volta in cui Batman viene mostrato nelle sue vesti di investigatore. Tutta l'ambientazione è costruita molto bene, con alcune intuizioni registiche incredibili (nella scena inizale, sembra che lui stia per uscire da ogni angolo di buio). Interpretazioni di Pattinson e Paul Dano tra le migliori. "
+  },
+   {
+    "tmdbId": 74308,
+    "title": "Detachment - Il distacco",
+    "rating": "8.5/10",
+    "review": "Film del 2011 alla regia di Tony Kaye. Film assolutamente drammatico che racconta tutto il dramma educativo (figura del professore interpretato magistralemente da Adrien Brody) sopratutto in determinati contesti."
+  },
+   {
+    "tmdbId": 7972,
+    "title": "Onora il padre e la madre",
+    "rating": "8/10",
+    "review": "Film del 2007 alla regia di Sidney Lumet. "
+  },
+   {
+    "tmdbId": 82693,
+    "title": "Il lato positivo",
+    "rating": "8/10",
+    "review": "Film del 2012 alla regia di David O. Russell. "
   }
 ]
